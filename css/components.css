@@ -1,0 +1,71 @@
+/* Cards, form fields, price-mode switch, package tiles, buttons, toast */
+.card{background:var(--cd);border-radius:var(--r);border:1px solid var(--bd);box-shadow:0 2px 16px rgba(26,22,18,.08);overflow:hidden}
+.ch{padding:16px 24px 13px;border-bottom:1px solid var(--bd);display:flex;align-items:center;gap:11px}
+.ci{width:33px;height:33px;background:var(--gl);border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:15px}
+.ch h2{font-size:14px;font-weight:700}.cb{padding:20px 24px}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld label{font-size:12px;font-weight:600;color:var(--im)}
+.fld input,.spi,.numinp{border:1.5px solid var(--bd);border-radius:8px;font-family:Heebo,sans-serif;color:var(--ik);background:var(--sf);direction:rtl;transition:border-color .15s,box-shadow .15s}
+.fld input{height:43px;padding:0 12px;font-size:15px;width:100%}
+.fld input:focus,.spi:focus,.numinp:focus{outline:none;border-color:var(--go);box-shadow:0 0 0 3px rgba(200,169,110,.15);background:#fff}
+.pm{display:flex;border:1.5px solid var(--bd);border-radius:9px;overflow:hidden;background:var(--sf)}
+.pmb{flex:1;padding:10px 12px;border:none;background:transparent;font-family:Heebo,sans-serif;font-size:13px;font-weight:500;color:var(--is);cursor:pointer;text-align:center;line-height:1.35;transition:background .15s,color .15s}
+.pmb.on{background:var(--ik);color:#fff;font-weight:600}
+.pmb:not(.on):hover{background:var(--gl);color:var(--ik)}
+.piw{display:none;margin-top:15px}.piw.on{display:block}
+.hr{height:1px;background:var(--bd);margin:15px 0 0}
+.sg{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.si{border:1.5px solid var(--bd);border-radius:9px;background:var(--sf);transition:border-color .15s,background .15s;cursor:pointer;user-select:none}
+.si:hover{border-color:var(--go);background:#fff}
+.si.on{border-color:var(--go);background:#fffdf8;box-shadow:0 2px 12px rgba(200,169,110,.18)}
+.st{padding:12px 13px 10px;display:flex;align-items:flex-start;gap:9px}
+.sc{width:18px;height:18px;border:2px solid var(--bd);border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;transition:background .15s,border-color .15s}
+.si.on .sc{background:var(--go);border-color:var(--go)}
+.ck{display:none}.si.on .ck{display:block}
+.sn{font-size:13px;font-weight:600;line-height:1.4}
+/* Sub-fields area inside section card */
+.sub{display:none;padding:0 13px 13px;border-top:1px solid transparent;cursor:default}
+.si.on .sub{display:block;border-top-color:var(--gl)}
+.sub-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.sub-row.one{grid-template-columns:1fr;margin-top:10px}
+.sub-fld{display:flex;flex-direction:column;gap:4px}
+.sub-fld label{font-size:11px;font-weight:600;color:var(--is)}
+.numinp{height:32px;padding:0 9px;font-size:13px;width:100%;border-radius:6px}
+/* Radio buttons for madad */
+.radio-row{display:flex;gap:8px;margin-top:10px}
+.rbtn{flex:1;padding:7px 10px;border:1.5px solid var(--bd);border-radius:7px;background:var(--sf);font-family:Heebo,sans-serif;font-size:12px;font-weight:600;color:var(--is);cursor:pointer;text-align:center;transition:background .15s,border-color .15s,color .15s}
+.rbtn.on{background:var(--ik);border-color:var(--ik);color:#fff}
+.rbtn:not(.on):hover{border-color:var(--go);background:#fff;color:var(--ik)}
+/* Price area */
+.spw{display:none;padding:0 13px 11px;border-top:1px solid transparent}
+.si.on.sp .spw{display:block;border-top-color:var(--gl)}
+.spl{font-size:11px;font-weight:600;color:var(--is);margin:9px 0 5px;display:block}
+.pr{position:relative}
+.spi{width:100%;height:34px;padding:0 10px 0 30px;font-size:13px;border-radius:6px}
+.ps{position:absolute;left:9px;top:50%;transform:translateY(-50%);font-size:12px;color:var(--is);pointer-events:none}
+.sar{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px}
+.cb2{background:none;border:none;font-family:Heebo,sans-serif;font-size:12px;font-weight:600;cursor:pointer;padding:4px 9px;border-radius:5px;transition:background .15s}
+.cb2.a{color:var(--gd)}.cb2.a:hover{background:var(--gl)}.cb2.b{color:var(--is)}.cb2.b:hover{background:var(--bd)}
+.sc2{font-size:12px;color:var(--is);background:var(--sf);padding:3px 11px;border-radius:20px;border:1px solid var(--bd)}
+.gbtn{width:100%;height:52px;background:var(--ik);color:#fff;border:none;border-radius:11px;font-family:Heebo,sans-serif;font-size:16px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px;transition:background .15s,transform .1s,box-shadow .15s;box-shadow:0 4px 20px rgba(26,22,18,.2)}
+.gbtn:hover{background:#2d2620;box-shadow:0 6px 28px rgba(26,22,18,.28);transform:translateY(-1px)}
+.gbtn:active{transform:none}.gbtn:disabled{background:var(--is);cursor:not-allowed;transform:none;box-shadow:none}
+.sp2{width:18px;height:18px;border:2.5px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:rot .7s linear infinite;display:none}
+.gbtn.ld .sp2{display:block}.gbtn.ld .bt{display:none}
+@keyframes rot{to{transform:rotate(360deg)}}
+.ts{position:fixed;bottom:26px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--ik);color:#fff;padding:12px 20px;border-radius:11px;font-size:14px;font-weight:500;box-shadow:0 8px 30px rgba(0,0,0,.25);z-index:9999;transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .35s;opacity:0;white-space:nowrap}
+.ts.on{transform:translateX(-50%) translateY(0);opacity:1}.ts.err{background:#c0392b}.ts.ok{background:var(--gn)}
+/* Helpers (replace former inline styles) */
+.pmb-sub{font-size:11px;opacity:.7}
+.tp-input{padding-left:28px}
+.sar-actions{display:flex;gap:5px}
+.sub-block{margin-top:10px}
+.sub-block .sub-fld{margin-bottom:5px}
+/* Template tabs (general / Eilat) and group headings inside the package grid */
+.tpl-tabs{margin-bottom:16px}
+.tpl-tabs .pmb{font-size:14px;font-weight:600;padding:11px 12px}
+.sg-title{grid-column:1/-1;font-size:12px;font-weight:700;color:var(--gd);margin:8px 2px 0;padding-bottom:5px;border-bottom:1px solid var(--gl)}
+.sg-title:first-child{margin-top:0}
+[hidden]{display:none!important}
+@media(max-width:580px){.sg-title{grid-column:1}}

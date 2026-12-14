@@ -1,0 +1,2 @@
+/* Narrow screens */
+@media(max-width:580px){.hdr{padding:15px 16px}.main{padding:18px 12px 60px}.cb{padding:16px}.fr,.sg,.sub-row{grid-template-columns:1fr}}

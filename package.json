@@ -1,0 +1,11 @@
+{
+  "name": "quote-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "מחולל הצעות מחיר – מרכז הנדל\"ן",
+  "scripts": {
+    "build": "python3 scripts/build.py",
+    "test": "python3 scripts/build.py && python3 -m unittest discover -s tests && node --test tests/*.test.mjs",
+    "inspect": "python3 scripts/inspect_template.py"
+  }
+}

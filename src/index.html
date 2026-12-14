@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מחולל הצעות מחיר</title>
+<!-- build:jszip -->
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+<!-- build:css -->
+</style>
+</head>
+<body>
+<header class="hdr">
+  <div class="hl">מ</div>
+  <div><h1>מחולל הצעות מחיר</h1><p>מרכז הנדל&quot;ן</p></div>
+</header>
+<main class="main">
+  <div class="card"><div class="ch"><div class="ci">&#128100;</div><h2>פרטי לקוח</h2></div>
+    <div class="cb"><div class="fr">
+      <div class="fld"><label for="cn">שם לקוח / חברה</label><input type="text" id="cn" placeholder="לדוגמה: חברת יעקב בע&quot;מ"></div>
+      <div class="fld"><label for="qd">תאריך ההצעה</label><input type="text" id="qd"></div>
+    </div></div></div>
+  <div class="card" id="price-card"><div class="ch"><div class="ci">&#128176;</div><h2>הגדרת מחיר</h2></div>
+    <div class="cb">
+      <div class="pm">
+        <button class="pmb on" id="bt" data-action="set-price-mode" data-mode="total">מחיר כולל אחד<br><span class="pmb-sub">לכל החבילות ביחד</span></button>
+        <button class="pmb" id="bp" data-action="set-price-mode" data-mode="perPackage">מחיר לכל חבילה בנפרד<br><span class="pmb-sub">יופיע מתחת לכל פריט</span></button>
+      </div>
+      <div class="piw on" id="tpw"><div class="hr"></div>
+        <div class="fld"><label for="tp">סכום כולל (ללא מע&quot;מ)</label>
+          <div class="pr"><input type="text" id="tp" placeholder="לדוגמה: 120,000" class="tp-input"><span class="ps">&#8362;</span></div></div>
+      </div>
+    </div></div>
+  <div class="card"><div class="ch"><div class="ci">&#128203;</div><h2>בחירת חבילות</h2></div>
+    <div class="cb">
+      <div class="pm tpl-tabs" id="tpl-tabs" role="tablist" aria-label="סוג הצעה"></div>
+      <div class="sar">
+        <div class="sar-actions"><button class="cb2 a" data-action="select-all">בחר הכל</button><button class="cb2 b" data-action="clear-all">נקה הכל</button></div>
+        <span class="sc2" id="scnt">אין נבחרות</span>
+      </div>
+      <div class="sg" id="sg"></div>
+    </div></div>
+  <button class="gbtn" id="gb" data-action="generate">
+    <span class="bt">&#11015; הורד הצעת מחיר (Word)</span>
+    <div class="sp2"></div>
+  </button>
+</main>
+<div class="ts" id="ts"></div>
+
+<!-- build:data -->
+<script>
+<!-- build:js -->
+</script>
+</body>
+</html>
