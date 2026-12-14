@@ -1,0 +1,44 @@
+<w:p w14:paraId="0F955E79" w14:textId="569F01D8" w:rsidR="00DE397C" w:rsidRPr="00F415B0" w:rsidRDefault="00DE397C" w:rsidP="00DE397C">
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="8"/>
+        </w:numPr>
+        <w:pBdr>
+          <w:top w:val="nil"/>
+          <w:left w:val="nil"/>
+          <w:bottom w:val="nil"/>
+          <w:right w:val="nil"/>
+          <w:between w:val="nil"/>
+        </w:pBdr>
+        <w:spacing w:after="0" w:line="360" w:lineRule="auto"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+          <w:bCs/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:rtl/>
+        </w:rPr>
+        <w:t>מיתוג באירוע עצמו</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:rtl/>
+        </w:rPr>
+        <w:t>- נוכחות הלוגו בקיר לוגויים.</w:t>
+      </w:r>
+    </w:p>

@@ -1,0 +1,21 @@
+<w:p w14:paraId="640B42B8" w14:textId="77777777" w:rsidR="00CF6C24" w:rsidRPr="00F415B0" w:rsidRDefault="00CF6C24" w:rsidP="00F76D5A">
+      <w:pPr>
+        <w:widowControl/>
+        <w:pBdr>
+          <w:top w:val="nil"/>
+          <w:left w:val="nil"/>
+          <w:bottom w:val="nil"/>
+          <w:right w:val="nil"/>
+          <w:between w:val="nil"/>
+        </w:pBdr>
+        <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+        <w:ind w:left="360"/>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:hAnsi="David" w:cs="David"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>

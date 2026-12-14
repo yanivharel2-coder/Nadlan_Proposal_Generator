@@ -1,0 +1,151 @@
+{
+  "$comment": "Template manifest. Paragraph files in each dir are emitted in filename order. See template/README.md.",
+  "id": "general",
+  "label": "כללי",
+  "filePrefix": "הצעת_מחיר_",
+  "pricing": {
+    "modes": [
+      "total",
+      "perPackage"
+    ],
+    "default": "total",
+    "priceLine": "עלות: {price} + מע\"מ"
+  },
+  "header": {
+    "dir": "header",
+    "customerLineAfter": "03.xml"
+  },
+  "sections": [
+    {
+      "id": "shulchan_agol",
+      "name": "שולחן עגול – אירוע סגור",
+      "dir": "sections/shulchan_agol"
+    },
+    {
+      "id": "tochten_nadlan",
+      "name": "פעילות תוכן – מרכז הנדל\"ן",
+      "dir": "sections/tochten_nadlan",
+      "fields": [
+        {
+          "key": "text",
+          "type": "number",
+          "label": "מס׳ כתבות טקסט",
+          "placeholder": "למשל: 4"
+        },
+        {
+          "key": "video",
+          "type": "number",
+          "label": "מס׳ כתבות וידאו",
+          "placeholder": "למשל: 2"
+        }
+      ],
+      "patches": [
+        {
+          "find": "________",
+          "replace": "{text}"
+        },
+        {
+          "find": "_____\\s+כתבות וידאו",
+          "replace": "{video} כתבות וידאו"
+        }
+      ]
+    },
+    {
+      "id": "sidrat_hartsaot",
+      "name": "סדרת הרצאות מקצועיות",
+      "dir": "sections/sidrat_hartsaot"
+    },
+    {
+      "id": "hartsaa_yechida",
+      "name": "הרצאה מקצועית (וובינר)",
+      "dir": "sections/hartsaa_yechida"
+    },
+    {
+      "id": "tochten_calcalist",
+      "name": "פעילות תוכן – כלכליסט",
+      "dir": "sections/tochten_calcalist",
+      "fields": [
+        {
+          "key": "video",
+          "type": "number",
+          "label": "מס׳ כתבות וידאו",
+          "placeholder": "למשל: 2"
+        },
+        {
+          "key": "text",
+          "type": "number",
+          "label": "מס׳ כתבות טקסט",
+          "placeholder": "למשל: 4"
+        }
+      ],
+      "patches": [
+        {
+          "find": "_____\\s+כתבות וידאו",
+          "replace": "{video} כתבות וידאו"
+        },
+        {
+          "find": "_____\\s+כתבות טקסט",
+          "replace": "{text} כתבות טקסט"
+        }
+      ]
+    },
+    {
+      "id": "madad_hitchadshut",
+      "name": "מדד ההתחדשות העירונית 2027",
+      "dir": "sections/madad_hitchadshut",
+      "fields": [
+        {
+          "key": "page",
+          "type": "choice",
+          "label": "גודל עמוד בספר",
+          "default": "half",
+          "options": [
+            {
+              "value": "half",
+              "label": "חצי עמוד"
+            },
+            {
+              "value": "full",
+              "label": "עמוד שלם"
+            }
+          ]
+        }
+      ],
+      "patches": [
+        {
+          "find": "_________",
+          "replace": "{page}"
+        }
+      ]
+    },
+    {
+      "id": "psagat_hartsaa",
+      "name": "אירוע פסגת ההתחדשות – הרצאה",
+      "dir": "sections/psagat_hartsaa"
+    },
+    {
+      "id": "psagat_panel",
+      "name": "אירוע פסגת ההתחדשות – פאנל",
+      "dir": "sections/psagat_panel"
+    },
+    {
+      "id": "notem_chsut_ragil",
+      "name": "נותן חסות רגילה",
+      "dir": "sections/notem_chsut_ragil"
+    },
+    {
+      "id": "chsut_psagat",
+      "name": "חסות באירוע פסגת ההתחדשות 2027",
+      "dir": "sections/chsut_psagat"
+    },
+    {
+      "id": "kenes_darom",
+      "name": "כנס דרום 2027 – חסות מרכזית",
+      "dir": "sections/kenes_darom"
+    }
+  ],
+  "footer": {
+    "dir": "footer",
+    "totalPriceBeforeText": "תהליך עבודה"
+  }
+}

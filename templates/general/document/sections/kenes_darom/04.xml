@@ -1,0 +1,33 @@
+<w:p w14:paraId="32E6A9BB" w14:textId="77777777" w:rsidR="00AA6BF7" w:rsidRPr="00F06E48" w:rsidRDefault="00AA6BF7" w:rsidP="00AA6BF7">
+      <w:pPr>
+        <w:pStyle w:val="ListParagraph"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="9"/>
+        </w:numPr>
+        <w:pBdr>
+          <w:top w:val="nil"/>
+          <w:left w:val="nil"/>
+          <w:bottom w:val="nil"/>
+          <w:right w:val="nil"/>
+          <w:between w:val="nil"/>
+        </w:pBdr>
+        <w:spacing w:after="0" w:line="360" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:rtl/>
+        </w:rPr>
+        <w:t>הופעה בפרסומים המקדימים לאירוע</w:t>
+      </w:r>
+    </w:p>

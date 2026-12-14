@@ -1,0 +1,26 @@
+<w:p w14:paraId="560A3E8D" w14:textId="77777777" w:rsidR="00AA6BF7" w:rsidRPr="00F06E48" w:rsidRDefault="00AA6BF7" w:rsidP="00AA6BF7">
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="9"/>
+        </w:numPr>
+        <w:spacing w:after="0" w:line="360" w:lineRule="auto"/>
+        <w:contextualSpacing/>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="Times New Roman" w:hAnsi="David" w:cs="David"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="Times New Roman" w:hAnsi="David" w:cs="David"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:rtl/>
+        </w:rPr>
+        <w:t xml:space="preserve">לוגו לאורך האירוע בקיר צילומים ומקומות נוספים באירוע.  </w:t>
+      </w:r>
+    </w:p>

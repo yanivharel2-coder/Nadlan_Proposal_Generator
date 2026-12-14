@@ -58,3 +58,10 @@ templates/<id>/
 2. כתבו `template.json`; פצלו את הפסקאות לקבצים (`scripts/inspect_template.py <id>` עוזר לאתר).
 3. הוסיפו את ה-id ל-`TEMPLATE_ORDER` ב-`scripts/build.py`.
 4. `npm test` – הבדיקות יבדקו את התבנית החדשה אוטומטית (XML, בולטים, קישורים, סגנונות, placeholders).
+
+## פרסום ב-GitHub Pages
+
+ב-GitHub: Settings → Pages → Build and deployment → Source → GitHub Actions.
+ה-workflow `Deploy to Pages` מריץ את הבדיקות ובונה את האתר בכל push ל-main.
+אפשר להפעיל אותו גם ידנית מלשונית Actions. ה-workflow `CI` בודק גם Pull Requests.
+האתר ציבורי; אין להוסיף נתוני לקוחות או סודות למאגר. JSZip עדיין נטען מ-CDN.

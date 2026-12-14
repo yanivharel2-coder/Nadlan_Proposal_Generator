@@ -1,8 +1,0 @@
-/* Design tokens, reset, page shell (header + main column) */
-:root{--bg:#f0ece4;--sf:#faf8f4;--cd:#fff;--go:#c8a96e;--gl:#f0e6cc;--gd:#9a7a3e;--ik:#1a1612;--im:#4a3f30;--is:#8a7a65;--bd:#ddd5c4;--gn:#3d6b4f;--r:12px}
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Heebo,sans-serif;background:var(--bg);color:var(--ik);min-height:100vh;direction:rtl}
-.hdr{background:var(--ik);color:#fff;padding:22px 36px;display:flex;align-items:center;gap:16px;position:sticky;top:0;z-index:100;box-shadow:0 2px 20px rgba(0,0,0,.3)}
-.hl{width:40px;height:40px;background:var(--go);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:800;color:var(--ik)}
-.hdr h1{font-size:19px;font-weight:700}.hdr p{font-size:12px;color:rgba(255,255,255,.5);margin-top:2px}
-.main{max-width:880px;margin:0 auto;padding:32px 18px 80px;display:flex;flex-direction:column;gap:22px}

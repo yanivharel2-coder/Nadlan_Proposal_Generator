@@ -1,0 +1,46 @@
+<w:p w14:paraId="31DAF149" w14:textId="77777777" w:rsidR="00AA6BF7" w:rsidRPr="00E73199" w:rsidRDefault="00AA6BF7" w:rsidP="00AA6BF7">
+      <w:pPr>
+        <w:spacing w:after="0" w:line="360" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+          <w:color w:val="4472C4" w:themeColor="accent1"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:u w:val="single"/>
+          <w:rtl/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+          <w:color w:val="4472C4" w:themeColor="accent1"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:u w:val="single"/>
+          <w:rtl/>
+        </w:rPr>
+        <w:t xml:space="preserve">כנס דרום 2027 – חסות מרכזית</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David" w:hint="cs"/>
+          <w:color w:val="4472C4" w:themeColor="accent1"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:u w:val="single"/>
+          <w:rtl/>
+        </w:rPr>
+        <w:t></w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+          <w:color w:val="4472C4" w:themeColor="accent1"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:u w:val="single"/>
+          <w:rtl/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+    </w:p>

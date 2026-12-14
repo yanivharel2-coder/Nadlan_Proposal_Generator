@@ -1,0 +1,32 @@
+<w:p w14:paraId="2844E244" w14:textId="0C04DF19" w:rsidR="004B332B" w:rsidRPr="00F415B0" w:rsidRDefault="004B332B" w:rsidP="004B332B">
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="1"/>
+          <w:numId w:val="4"/>
+        </w:numPr>
+        <w:pBdr>
+          <w:top w:val="nil"/>
+          <w:left w:val="nil"/>
+          <w:bottom w:val="nil"/>
+          <w:right w:val="nil"/>
+          <w:between w:val="nil"/>
+        </w:pBdr>
+        <w:spacing w:after="0" w:line="360" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:rtl/>
+        </w:rPr>
+        <w:t>קידום אישי של החברה ברשתות החברתיות בקמפיין ממומן .</w:t>
+      </w:r>
+    </w:p>

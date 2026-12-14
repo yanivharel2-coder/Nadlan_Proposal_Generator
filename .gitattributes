@@ -1,0 +1,13 @@
+# Default: normalise text files to LF.  (Later rules win, so the exceptions come after.)
+* text=auto eol=lf
+
+# Word template parts must stay byte-exact (no line-ending conversion).
+templates/**/*.xml   -text
+templates/**/*.rels  -text
+
+# Binary assets
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.JPG  binary
+*.emf  binary

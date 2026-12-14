@@ -1,0 +1,37 @@
+<w:p w14:paraId="443CB59F" w14:textId="1FCAB0CD" w:rsidR="001D1C09" w:rsidRDefault="001D1C09" w:rsidP="001D1C09">
+      <w:pPr>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="7"/>
+        </w:numPr>
+        <w:pBdr>
+          <w:top w:val="nil"/>
+          <w:left w:val="nil"/>
+          <w:bottom w:val="nil"/>
+          <w:right w:val="nil"/>
+          <w:between w:val="nil"/>
+        </w:pBdr>
+        <w:spacing w:after="0" w:line="360" w:lineRule="auto"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David" w:hint="cs"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:rtl/>
+        </w:rPr>
+        <w:t xml:space="preserve">סינק ייעודי מתוך הפאנל מותאם לרשתות החברתיות. </w:t>
+      </w:r>
+      
+      
+      
+      
+    </w:p>

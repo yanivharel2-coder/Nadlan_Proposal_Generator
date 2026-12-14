@@ -1,0 +1,26 @@
+<w:p w14:paraId="3497B705" w14:textId="77777777" w:rsidR="00E068AF" w:rsidRPr="00F415B0" w:rsidRDefault="00CF6C24">
+      <w:pPr>
+        <w:widowControl/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="1"/>
+        </w:numPr>
+        <w:spacing w:after="0" w:line="360" w:lineRule="auto"/>
+        <w:ind w:right="360"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="Arial" w:hAnsi="David" w:cs="David"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="Arial" w:hAnsi="David" w:cs="David"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:rtl/>
+        </w:rPr>
+        <w:t>כתבות וידאו הכוללת צילום באתר בניה או משרד או במסגרת האולפן</w:t>
+      </w:r>
+    </w:p>

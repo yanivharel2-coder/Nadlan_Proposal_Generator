@@ -1,0 +1,14 @@
+<w:sectPr w:rsidR="00E068AF" w:rsidRPr="00F415B0">
+      <w:headerReference w:type="even" r:id="rId59"/>
+      <w:headerReference w:type="default" r:id="rId60"/>
+      <w:footerReference w:type="even" r:id="rId61"/>
+      <w:footerReference w:type="default" r:id="rId62"/>
+      <w:headerReference w:type="first" r:id="rId63"/>
+      <w:footerReference w:type="first" r:id="rId64"/>
+      <w:pgSz w:w="11906" w:h="16838"/>
+      <w:pgMar w:top="2250" w:right="1800" w:bottom="1440" w:left="1800" w:header="0" w:footer="720" w:gutter="0"/>
+      <w:pgNumType w:start="1"/>
+      <w:cols w:space="720"/>
+    </w:sectPr>
+  </w:body>
+</w:document>

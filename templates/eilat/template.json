@@ -1,0 +1,132 @@
+{
+  "$comment": "Eilat conference template. Sections with \"include\" are borrowed from another template at build time. See templates/README.md.",
+  "id": "eilat",
+  "label": "אילת",
+  "filePrefix": "הצעת_מחיר_אילת_",
+  "pricing": {
+    "modes": [
+      "perPackage"
+    ],
+    "default": "perPackage",
+    "priceLine": "עלות החבילה - {price} ₪ + מע\"מ"
+  },
+  "header": {
+    "dir": "header",
+    "customerLineAfter": "02.xml"
+  },
+  "sections": [
+    {
+      "id": "hartsaa",
+      "name": "הרצאה",
+      "group": "חבילות הועידה",
+      "dir": "sections/hartsaa",
+      "price": {
+        "default": "90,000",
+        "paragraph": "09.xml"
+      }
+    },
+    {
+      "id": "panel",
+      "name": "פאנל",
+      "group": "חבילות הועידה",
+      "dir": "sections/panel",
+      "price": {
+        "default": "80,000",
+        "paragraph": "09.xml"
+      }
+    },
+    {
+      "id": "amda",
+      "name": "עמדה באירוע",
+      "group": "חבילות הועידה",
+      "dir": "sections/amda",
+      "price": {
+        "default": "80,000",
+        "paragraph": "04.xml"
+      }
+    },
+    {
+      "id": "hartsaa_digitalit",
+      "name": "הרצאה דיגיטלית",
+      "group": "חבילות הועידה",
+      "dir": "sections/hartsaa_digitalit",
+      "price": {
+        "default": "70,000",
+        "paragraph": "09.xml"
+      }
+    },
+    {
+      "id": "shulchan_agol",
+      "name": "שולחן עגול / שולחן עירוני",
+      "group": "חבילות הועידה",
+      "dir": "sections/shulchan_agol",
+      "price": {
+        "default": "80,000",
+        "paragraph": "06.xml"
+      }
+    },
+    {
+      "id": "chsut_merkazit",
+      "name": "חסות מרכזית",
+      "group": "חבילות הועידה",
+      "dir": "sections/chsut_merkazit",
+      "price": {
+        "default": "250,000",
+        "paragraph": "16.xml"
+      }
+    },
+    {
+      "group": "השלמות מהתבנית הכללית",
+      "include": {
+        "template": "general",
+        "section": "tochten_nadlan",
+        "numPrMap": {
+          "1/4": "0/2"
+        }
+      }
+    },
+    {
+      "group": "השלמות מהתבנית הכללית",
+      "include": {
+        "template": "general",
+        "section": "sidrat_hartsaot",
+        "numPrMap": {
+          "1/4": "0/2"
+        }
+      }
+    },
+    {
+      "group": "השלמות מהתבנית הכללית",
+      "include": {
+        "template": "general",
+        "section": "hartsaa_yechida",
+        "numPrMap": {
+          "1/4": "0/2"
+        }
+      }
+    },
+    {
+      "group": "השלמות מהתבנית הכללית",
+      "include": {
+        "template": "general",
+        "section": "tochten_calcalist",
+        "numPrMap": {
+          "1/4": "0/2"
+        }
+      }
+    },
+    {
+      "group": "השלמות מהתבנית הכללית",
+      "include": {
+        "template": "general",
+        "section": "madad_hitchadshut",
+        "numPrMap": {
+          "1/4": "0/2"
+        }
+      }
+    }
+  ],
+  "footer": {
+    "dir": "footer"
+  }
+}

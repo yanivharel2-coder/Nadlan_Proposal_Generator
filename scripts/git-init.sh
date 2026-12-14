@@ -41,7 +41,7 @@ find . -name __pycache__ -type d -prune -exec rm -rf {} +
 
 git init -q -b main
 
-git add .gitignore .gitattributes package.json README.md CHANGELOG.md docs/ vendor/
+git add .gitignore .gitattributes package.json README.md CHANGELOG.md docs/ vendor/ .github/
 git commit -q -m "chore: project scaffolding and docs"
 
 git add src/

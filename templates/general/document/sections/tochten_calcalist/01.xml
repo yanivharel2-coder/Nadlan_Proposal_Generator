@@ -1,0 +1,111 @@
+<w:p w14:paraId="4453A98C" w14:textId="77777777" w:rsidR="00E068AF" w:rsidRPr="00F415B0" w:rsidRDefault="00CF6C24" w:rsidP="00CF6C24">
+      <w:pPr>
+        <w:pBdr>
+          <w:top w:val="nil"/>
+          <w:left w:val="nil"/>
+          <w:bottom w:val="nil"/>
+          <w:right w:val="nil"/>
+          <w:between w:val="nil"/>
+        </w:pBdr>
+        <w:spacing w:after="0" w:line="360" w:lineRule="auto"/>
+        <w:ind w:left="360"/>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+          <w:b/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+      </w:pPr>
+      <w:hyperlink r:id="rId28">
+        <w:r>
+          <w:rPr>
+            <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+            <w:b/>
+            <w:color w:val="0563C1"/>
+            <w:sz w:val="24"/>
+            <w:szCs w:val="24"/>
+            <w:u w:val="single"/>
+            <w:rtl/>
+          </w:rPr>
+          <w:t>פעילות</w:t>
+        </w:r>
+      </w:hyperlink>
+      <w:hyperlink r:id="rId29">
+        <w:r>
+          <w:rPr>
+            <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+            <w:b/>
+            <w:color w:val="0563C1"/>
+            <w:sz w:val="24"/>
+            <w:szCs w:val="24"/>
+            <w:u w:val="single"/>
+            <w:rtl/>
+          </w:rPr>
+          <w:t xml:space="preserve"> </w:t>
+        </w:r>
+      </w:hyperlink>
+      <w:hyperlink r:id="rId30">
+        <w:r>
+          <w:rPr>
+            <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+            <w:b/>
+            <w:color w:val="0563C1"/>
+            <w:sz w:val="24"/>
+            <w:szCs w:val="24"/>
+            <w:u w:val="single"/>
+            <w:rtl/>
+          </w:rPr>
+          <w:t>תוכן</w:t>
+        </w:r>
+      </w:hyperlink>
+      <w:hyperlink r:id="rId31">
+        <w:r>
+          <w:rPr>
+            <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+            <w:b/>
+            <w:color w:val="0563C1"/>
+            <w:sz w:val="24"/>
+            <w:szCs w:val="24"/>
+            <w:u w:val="single"/>
+            <w:rtl/>
+          </w:rPr>
+          <w:t xml:space="preserve"> </w:t>
+        </w:r>
+      </w:hyperlink>
+      <w:hyperlink r:id="rId32">
+        <w:r>
+          <w:rPr>
+            <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+            <w:b/>
+            <w:color w:val="0563C1"/>
+            <w:sz w:val="24"/>
+            <w:szCs w:val="24"/>
+            <w:u w:val="single"/>
+            <w:rtl/>
+          </w:rPr>
+          <w:t>כלכליסט</w:t>
+        </w:r>
+      </w:hyperlink>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+          <w:color w:val="0563C1"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:u w:val="single"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="David" w:eastAsia="David" w:hAnsi="David" w:cs="David"/>
+          <w:b/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+          <w:rtl/>
+        </w:rPr>
+        <w:t xml:space="preserve">– כתבות וידאו וכתבות טקסט </w:t>
+      </w:r>
+    </w:p>
