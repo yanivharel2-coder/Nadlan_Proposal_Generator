@@ -169,3 +169,52 @@ test('eilat: tab states are independent', () => {
   assert.equal(st.byTemplate[E].selected.size, 0);
   assert.equal(st.byTemplate[G].selected.size, 1);
 });
+
+// --------------------------------------------- eilat category inside general
+test('general: Eilat category offers all native Eilat packages', () => {
+  const secs = data.templates[G].document.sections;
+  const eilatSecs = secs.filter(s => s.group === 'אילת');
+  assert.deepEqual(eilatSecs.map(s => s.id), [
+    'eilat_hartsaa', 'eilat_panel', 'eilat_amda',
+    'eilat_hartsaa_digitalit', 'eilat_shulchan_agol', 'eilat_chsut_merkazit',
+  ]);
+});
+
+test('general: Eilat package renders in the general frame with its default price', () => {
+  const st = make(G, ['eilat_hartsaa'], { priceMode: QG.PRICE_PER_PACKAGE });
+  assert.equal(st.byTemplate[G].prices.eilat_hartsaa, '90,000');
+  const t = text(build(G, st));
+  assert.match(t, /ביצוע הרצאה מקצועית לקהל ייעודי/);
+  assert.match(t, /עלות החבילה - 90,000 ₪ \+ מע"מ/);
+  assert.match(t, /תהליך עבודה/);                        // general footer
+  assert.match(t, /לכבוד: חברת בדיקה\s+תאריך: 14\/12\/2026/);
+  assert.doesNotMatch(t, /הסכם התקשרות השתתפות בועידת/);  // eilat-only header
+});
+
+test('general: Eilat packages render without a price line in total mode', () => {
+  const st = make(G, ['eilat_hartsaa'], { totalPrice: '120,000' });
+  const t = text(build(G, st));
+  assert.match(t, /ביצוע הרצאה מקצועית לקהל ייעודי/);
+  assert.match(t, /עלות כוללת: 120,000/);
+  assert.doesNotMatch(t, /עלות החבילה/);
+});
+
+test('general: borrowed Eilat bullets use the ported check-mark lists', () => {
+  const secs = data.templates[G].document.sections;
+  const xml = id => secs.find(s => s.id === id).paragraphs.map(p => p.xml).join('');
+  const h = xml('eilat_hartsaa');
+  assert.match(h, /<w:ilvl w:val="0"\/>\s*<w:numId w:val="10"\/>/);
+  assert.doesNotMatch(h, /<w:numId w:val="2"\/>/);
+  const c = xml('eilat_chsut_merkazit');
+  assert.match(c, /<w:ilvl w:val="0"\/>\s*<w:numId w:val="11"\/>/);
+  assert.match(c, /<w:ilvl w:val="1"\/>\s*<w:numId w:val="12"\/>/);
+});
+
+test('general: Eilat sponsorship hyperlink id resolves in the general rels', () => {
+  const secs = data.templates[G].document.sections;
+  const cxml = secs.find(s => s.id === 'eilat_chsut_merkazit').paragraphs.map(p => p.xml).join('');
+  const rid = cxml.match(/r:id="(rId\d+)"/)[1];
+  const rels = Buffer.from(data.templates[G].package['word/_rels/document.xml.rels'], 'base64').toString('utf8');
+  assert.ok(rels.includes(`Id="${rid}"`));
+  assert.ok(rels.includes('13tv.co.il'));
+});

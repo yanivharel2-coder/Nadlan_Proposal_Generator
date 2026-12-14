@@ -142,6 +142,73 @@
       "id": "kenes_darom",
       "name": "כנס דרום 2027 – חסות מרכזית",
       "dir": "sections/kenes_darom"
+    },
+    {
+      "id": "eilat_hartsaa",
+      "group": "אילת",
+      "include": {
+        "template": "eilat",
+        "section": "hartsaa",
+        "numPrMap": {
+          "0/2": "0/10"
+        }
+      }
+    },
+    {
+      "id": "eilat_panel",
+      "group": "אילת",
+      "include": {
+        "template": "eilat",
+        "section": "panel",
+        "numPrMap": {
+          "0/2": "0/10"
+        }
+      }
+    },
+    {
+      "id": "eilat_amda",
+      "group": "אילת",
+      "include": {
+        "template": "eilat",
+        "section": "amda",
+        "numPrMap": {
+          "0/2": "0/10"
+        }
+      }
+    },
+    {
+      "id": "eilat_hartsaa_digitalit",
+      "group": "אילת",
+      "include": {
+        "template": "eilat",
+        "section": "hartsaa_digitalit",
+        "numPrMap": {
+          "0/2": "0/10"
+        }
+      }
+    },
+    {
+      "id": "eilat_shulchan_agol",
+      "group": "אילת",
+      "include": {
+        "template": "eilat",
+        "section": "shulchan_agol",
+        "numPrMap": {
+          "0/2": "0/10"
+        }
+      }
+    },
+    {
+      "id": "eilat_chsut_merkazit",
+      "group": "אילת",
+      "include": {
+        "template": "eilat",
+        "section": "chsut_merkazit",
+        "numPrMap": {
+          "0/6": "0/11",
+          "1/7": "1/12"
+        }
+      }
     }
   ],
   "footer": {
