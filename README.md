@@ -1,95 +1,60 @@
-# מחולל הצעות מחיר
+# templates/
 
-כלי web (קובץ HTML אחד, בלי שרת) שמרכיב הצעת מחיר כקובץ Word: ממלאים שם לקוח ותאריך, בוחרים חבילות
-ושיטת תמחור, ולוחצים "הורד". כל הלוגיקה רצה בדפדפן.
-
-הכלי תומך בכמה **סוגי הצעה** (לשוניות בבחירת החבילות): **כללי** ו-**אילת**. לכל סוג מסמך Word משלו
-(כותרת עליונה, תנאים, חתימה), ובאילת יש גם חבילות שמושאלות מהכללי.
-
-## הרצה מהירה
-
-```bash
-python3 scripts/build.py          # בונה dist/quote-generator.html
-# פותחים את dist/quote-generator.html בדפדפן – אין צורך בשרת
-```
-
-דרישות: Python 3.9+ (בלי חבילות חיצוניות). להרצת הבדיקות גם Node 20+.
-
-## מבנה התיקיות
+כל תיקייה כאן היא **סוג הצעה** אחד = מסמך Word שלם, ולשונית אחת בממשק (כללי, אילת, …).
+סדר הלשוניות נקבע ב-`TEMPLATE_ORDER` שבראש `scripts/build.py`.
 
 ```
-quote-generator/
-├── src/                      קוד האפליקציה (מה שרואים בדפדפן)
-│   ├── index.html            שלד הדף, עם סמני build
-│   ├── css/                  base · components · responsive
-│   └── js/
-│       ├── utils.js          עזרים כלליים
-│       ├── state.js          ה-state היחיד (מקור האמת), נפרד לכל סוג הצעה
-│       ├── docx/             לוגיקת המסמך (בלי DOM, נבדקת באוטומציה)
-│       │   ├── xml.js        פסקאות שהקוד מייצר (לכבוד, שורות מחיר)
-│       │   ├── patches.js    החלפת ____ בערכים מהמשתמש
-│       │   ├── document.js   הרכבת word/document.xml
-│       │   └── package.js    אריזה ל-.docx והורדה (JSZip)
-│       ├── ui/               sections.js (חבילות) · chrome.js (לשוניות, כרטיס מחיר) · actions.js (אירועים)
-│       └── main.js           נקודת כניסה + "generate"
-├── templates/                תוכן ההצעות (Word) – כאן עורכים טקסטים
-│   ├── general/              הצעה כללית:  template.json · package/ · document/
-│   └── eilat/                ועידת אילת:  template.json · package/ · document/  (+ חבילות מושאלות מהכללי)
-├── scripts/                  build.py · inspect_template.py · extract_template.py
-├── tests/                    test_template.py (שלמות התבניות) · docx.test.mjs (לוגיקה)
-├── docs/                     ARCHITECTURE.md · KNOWN_ISSUES.md
-├── vendor/                   (אופציונלי) jszip.min.js לעבודה אופליין
-└── dist/                     הפלט הבנוי – לא נכנס ל-git
+templates/<id>/
+├── template.json        מניפסט: שם, תמחור, כותרת, חבילות, תחתית
+├── package/             שאר ה-docx: סגנונות, numbering, כותרת עליונה (header*.xml), לוגואים (media/)
+└── document/
+    ├── prefix.xml · suffix.xml     פתיחת/סגירת document.xml (namespaces, הגדרות עמוד)
+    ├── header/NN.xml               פסקאות קבועות בראש המסמך
+    ├── sections/<חבילה>/NN.xml     פסקאות של כל חבילה (נכנסות רק אם נבחרה)
+    └── footer/NN.xml               פסקאות קבועות בסוף (תנאים, דגשים, חתימה)
 ```
 
-פירוט מלא של `templates/` ושל `template.json` – ב-[`templates/README.md`](templates/README.md).
+## template.json
 
-## מה עורכים איפה
-
-| רוצה… | עורכים |
-|-------|--------|
-| לשנות טקסט בהצעה כללית | `templates/general/document/sections/<חבילה>/NN.xml` (או `header/`, `footer/`) |
-| לשנות טקסט בהצעת אילת | `templates/eilat/document/...` – אותו מבנה |
-| לשנות מחיר ברירת מחדל של חבילת אילת | `price.default` של החבילה ב-`templates/eilat/template.json` |
-| להחליף לוגו | להחליף את הקובץ ב-`templates/<id>/package/word/media/` (אותו שם וסוג) |
-| להוסיף / להסיר חבילה | תיקייה חדשה ב-`document/sections/` + רשומה ב-`template.json` של אותה תבנית |
-| להשאיל חבילה מהכללי לאילת | רשומת `include` ב-`templates/eilat/template.json` |
-| להוסיף שדה לחבילה (למשל "מס׳ הרצאות") | `fields` + `patches` של החבילה – בלי לגעת בקוד |
-| להוסיף סוג הצעה חדש | ראו `templates/README.md` |
-| לשנות עיצוב הממשק | `src/css/` |
-| לשנות לוגיקה | `src/js/` |
-
-**איתור פסקה:** `python3 scripts/inspect_template.py [תבנית] [שם-חבילה]` מדפיס כל קובץ פסקה עם הטקסט שלו.
-**סדר הפסקאות:** לפי שם הקובץ (`01.xml`, `02.xml`…). **סדר החבילות:** לפי `template.json`.
-
-### ייבוא קובץ Word שנערך
-
-אם ערכתם סגנונות/לוגו/כותרת ב-Word: `python3 scripts/extract_template.py edited.docx --template eilat`
-מרענן את `templates/eilat/package/`. (לעריכת טקסט עדיף לערוך את קבצי ה-XML או להשתמש ב-`--section`, ראו `-h`.)
-
-## בדיקות
-
-```bash
-npm test      # או: python3 scripts/build.py && python3 -m unittest discover -s tests && node --test tests/*.test.mjs
+```jsonc
+{
+  "id": "eilat", "label": "אילת",                  // label = שם הלשונית
+  "filePrefix": "הצעת_מחיר_אילת_",                 // תחילת שם קובץ ה-docx שיורד
+  "pricing": {
+    "modes": ["perPackage"],                        // "total" · "perPackage" (אם יש רק אחד – כרטיס "הגדרת מחיר" מוסתר)
+    "default": "perPackage",
+    "priceLine": "עלות החבילה - {price} ₪ + מע\"מ"  // שורת מחיר שנוצרת לחבילה (במצב perPackage)
+  },
+  "header": { "dir": "header", "customerLineAfter": "02.xml" },  // אחרי איזו פסקה נכנסת שורת "לכבוד: … תאריך: …"
+  "footer": { "dir": "footer", "totalPriceBeforeText": "..." },  // רק לתבנית שמאפשרת "total"
+  "sections": [ ... ]
+}
 ```
 
-בדיקות התבניות תופסות: XML שבור, `____` שנעלם מפסקה שיש לה patch, קובץ מדיה חסר, סיומת חסרה ב-`[Content_Types].xml`,
-בולט שלא מוגדר ב-`numbering.xml`, קישור (hyperlink) ללא relationship, סגנון שלא קיים, ומחיר ברירת מחדל לא תקין.
-
-## עבודה עם git
-
-- ענף ראשי `main`; כל שינוי בענף (`feat/…`, `fix/…`, `content/…`) ו-Pull Request.
-- הודעות commit: `content:` (טקסט הצעה) · `feat:` · `fix:` · `refactor:` · `docs:` · `test:`.
-  לדוגמה: `content: עדכון תבנית ל-2028`.
-- שינויי תוכן = diff קריא של קבצי XML קטנים (פסקה בקובץ), לא קובץ HTML ענק.
-- עדכנו `CHANGELOG.md` בכל גרסה; תייגו (`git tag v1.1.0`) וצרפו את `dist/quote-generator.html` כ-Release.
-
-### התחלה
-```bash
-cd quote-generator
-git init -b main
-git add .
-git commit -m "chore: initial commit – modular quote generator"
-git remote add origin <URL>
-git push -u origin main
+### חבילה רגילה
+```jsonc
+{ "id": "panel", "name": "פאנל", "group": "חבילות הועידה", "dir": "sections/panel",
+  "price": { "default": "80,000", "paragraph": "09.xml" } }
 ```
+- `group` – כותרת קבוצה מעל החבילות בממשק (אופציונלי).
+- `price` – אופציונלי. קובץ הפסקה `paragraph` מכיל את הטקסט `{{price}}` במקום הסכום; הסכום ההתחלתי (`default`) מופיע בשדה המחיר וניתן לעריכה. מחיר ריק = השורה לא נכנסת למסמך.
+  בלי `price`, מצב perPackage מוסיף שורה אחרי החבילה לפי `pricing.priceLine`.
+- `fields` + `patches` – שדות קלט שממלאים `____` בטקסט (ראו `docs/ARCHITECTURE.md`).
+
+### חבילה מושאלת מתבנית אחרת
+```jsonc
+{ "group": "השלמות מהתבנית הכללית",
+  "include": { "template": "general", "section": "tochten_nadlan", "numPrMap": { "1/4": "0/2" } } }
+```
+הפסקאות, השדות וההחלפות נלקחים מהתבנית המקורית בזמן ה-build – **עורכים רק במקור**.
+- `numPrMap` – מיפוי בולטים `"רמה/מזהה"` ← `"רמה/מזהה"` כדי שיתאימו להגדרות ה-numbering של המסמך המקבל
+  (כאן: רמה 1 של רשימה 4 בכללי ← רמה 0 של רשימה 2 באילת, ה-✔).
+- קישורים (hyperlinks) מועתקים אוטומטית ל-`word/_rels/document.xml.rels` של המסמך המקבל.
+- אפשר רק לשאול חבילות מקוריות (לא שאולות), ורק עם קישורים חיצוניים.
+
+## הוספת סוג הצעה חדש (למשל "פסגה")
+1. צרו `templates/<id>/` לפי המבנה למעלה. הדרך הקלה: שכפלו תיקייה קיימת, ואז רעננו את `package/` מקובץ ה-docx שלכם:
+   `python3 scripts/extract_template.py my.docx --template <id>`
+2. כתבו `template.json`; פצלו את הפסקאות לקבצים (`scripts/inspect_template.py <id>` עוזר לאתר).
+3. הוסיפו את ה-id ל-`TEMPLATE_ORDER` ב-`scripts/build.py`.
+4. `npm test` – הבדיקות יבדקו את התבנית החדשה אוטומטית (XML, בולטים, קישורים, סגנונות, placeholders).
